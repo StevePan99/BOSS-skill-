@@ -1,0 +1,33 @@
+# BOSS直聘自动投递配置模板
+# 请修改为你的个人信息
+
+search:
+  keywords:
+    - "产品经理"
+    - "用户增长"
+  city: "深圳"
+  salary_range: "15K以上"
+  salary_min_k: 15
+  experience: "3-5年"
+
+greetings:
+  - "您好，关注到贵公司的{job_title}岗位，和我的经历比较匹配，期待进一步沟通。"
+
+match:
+  min_score: 60
+
+limits:
+  daily_max: 50
+  interval_min: 3
+  interval_max: 8
+  max_pages: 5
+
+blacklist:
+  companies: []
+  title_keywords:
+    - "实习"
+    - "应届"
+  exclude_hr_title: []
+
+notify:
+  feishu: false
