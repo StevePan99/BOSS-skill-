@@ -55,11 +55,3 @@ boss-auto-apply/
 ├── env.local.ps1        # API key（请勿提交）
 └── data/                # 运行时数据
 ```
-
-## License
-
-MIT License
-
-## 致谢
-
-- 原项目：[binjiahao123/boss-auto-apply](https://gitee.com/binjiahao123/boss-auto-apply)
